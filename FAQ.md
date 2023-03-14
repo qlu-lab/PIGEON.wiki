@@ -2,7 +2,7 @@
 
 **Q.** Whether the additive effect GWAS need to include GxE terms when used in PIGEON?
 
-**A.** No, the additive effect GWAS **does not** require the inclusion of GxE terms.
+**A.** No, the additive effect GWAS **does not** require the inclusion of GxE terms. Therefore, you can use the summary statistics of almost all GWAS as input for PIGEON!
 
 ## GWIS (SNPxE) summary statistics
 
