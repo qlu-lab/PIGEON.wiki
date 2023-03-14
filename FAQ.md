@@ -1,11 +1,10 @@
-### GWAS summary statistics
-***
+## GWAS summary statistics
 
 **Q.** Whether the additive effect GWAS need to include GxE terms when used in PIGEON?
 
 **A.** No, the additive effect GWAS **does not** require the inclusion of GxE terms.
 
-### GWIS summary statistics
+## GWIS (SNPxE) summary statistics
 
 **Q.** Could I used the GWIS without centering environment as input for PIGEON?
 
