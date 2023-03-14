@@ -8,4 +8,4 @@
 
 **Q.** Could I used the GWIS without centering environment as input for PIGEON?
 
-**A.** Yes, you can use the GWIS summary statistics with or without centering the environment. PIGEON only used the Z-score for SNPxE results, which is invariant to centering and standardization of the environment.
+**A.** Yes, you can use the GWIS summary statistics with or without centering the environment. PIGEON only used the Z-score for SNPxE results, which is invariant to centering and standardization of the environment. The detailed proof can be found in the Lemma1 of the [Supplementary Note](https://www.biorxiv.org/content/10.1101/2022.12.11.519973v1.supplementary-material) in the PIGEON paper
